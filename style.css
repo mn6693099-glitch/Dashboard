@@ -1,0 +1,149 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    color: #fff;
+    transition: .5s;
+
+}
+body{
+    background: #123;
+    display: flex;
+    
+    
+}
+.sidebar{
+    background-color: #0F172A;
+    height: 100vh;
+    width: 55px;
+    padding: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.sidebar:hover{
+    width: 260px;
+    
+}
+.img-box{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid green;
+    flex-shrink: 0;
+}
+.img-box img{
+    width: 100%;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+}
+ul{
+    list-style: none;
+    position: relative;
+    height: 95%;
+    
+    
+}
+
+
+ul li a{
+    text-decoration: none;
+    display: block;  
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+ul li a:hover, .home, .card:hover, td:hover{
+    background: #334155;
+}
+ul li a i{
+    font-size: 30px;
+}
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.log-out  a{
+    background: #a00;
+}
+main{
+    width: 100%;
+}
+.head{ 
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1D4ED8;
+    padding: 15px 0;
+    border-radius: 5px;
+     
+}
+.head:hover{
+    background-color: #2563EB;
+}
+.head p, .head i{
+    margin: 0 10px;
+    font-size: 25px;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.card{
+    height: 200px;
+    border-radius: 8px;
+    padding: 0 15px;
+    margin: 5px 5px;
+    background: #0F172A;
+    flex-basis: 200px;
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.card i{
+    font-size: 40px;
+}
+.data span{
+    font-size: 25px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    padding: 10px 15px;
+    height: 480px;
+}
+th{
+    background: #1D4ED8;
+    padding: 0 10px;
+    height:30px ;
+    border-radius: 8px;
+    
+}
+td{
+    background: #0F172A;
+    padding: 0 10px;
+    height:30px ;
+    border-radius: 8px;
+}
+.price{
+    background: green;
+}
+.count{
+    background: #ffff0065;
+    color: black;
+}
